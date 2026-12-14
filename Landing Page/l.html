@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Navigation Menu</title>
+    <style>
+        /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+/* Scrolled Style */
+#navbar.scrolled {
+    background: #1e3a8a;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    background-color: white;
+    color: #1e3a8a;
+}
+
+/* Demo Content */
+.content {
+    height: 200vh;
+    background: linear-gradient(to bottom, #4f46e5, #06b6d4);
+    padding-top: 100px;
+    color: white;
+    text-align: center;
+}
+
+.content h1 {
+    margin-top: 50px;
+    font-size: 3rem;
+}
+
+.content p {
+    margin-top: 20px;
+    font-size: 1.2rem;
+}                                                
+    </style>
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="logo">MySite</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="content">
+        <h1>Scroll Down</h1>
+        <p>
+            This page demonstrates a navigation menu that changes style
+            when scrolling and when hovering over menu items.
+        </p>
+    </section>
+
+    <script src=".js"></script>
+</body>
+</html>
